@@ -1,0 +1,18 @@
+.light {
+  --sidebar-bg: #f7f6fb;
+  --sidebar-active: #583985;
+  --links: #533086;
+  --quote-bg: #f5f1fa;
+  --quote-border: #8468a1;
+}
+.content main { max-width: 84ch; margin-inline: auto; }
+.content main h1 { font-size: clamp(2.8rem, 4.5vw, 4rem); letter-spacing: -.035em; line-height: 1.24; }
+.content main h2 { margin-top: 2em; padding-bottom: .3em; border-bottom: 1px solid var(--table-border-color); font-size: 1.45em; }
+.content main p, .content main li, .content main td { line-height: 1.85; }
+.content main p a, .content main li a, .content main td a { text-decoration: underline; text-underline-offset: .18em; }
+.content main table { display: block; max-width: 100%; overflow-x: auto; margin: 1em 0; }
+.content main th, .content main td { text-align: start; vertical-align: top; }
+.content main blockquote { margin-inline: 0; }
+.content main pre { border-radius: .4rem; }
+.sidebar .chapter li.part-title { margin-top: 1.5em; }
+@media (max-width: 600px) { .content main th, .content main td { padding: .4em .5em; } }

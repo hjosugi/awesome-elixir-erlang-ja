@@ -1,0 +1,15 @@
+[book]
+title = "Elixir / Erlang 実践ガイド"
+description = "Elixir と Erlang を同じ BEAM の上で学ぶ。実験、ソース読解、日本語の Awesome リスト。"
+language = "ja"
+src = "src"
+
+[build]
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+additional-css = ["theme/guide.css"]
+additional-js = ["theme/search-ja.js"]
+no-section-label = true

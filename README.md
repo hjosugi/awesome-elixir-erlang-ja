@@ -29,4 +29,6 @@ iex -S mix
 
 ## GitHub Pages で公開する
 
+公開先は `hjosugi/awesome-elixir-erlang-ja` です。標準の Pages URL は `https://hjosugi.github.io/awesome-elixir-erlang-ja/` です。
+
 Markdown と設定を置くブランチは `public` です。公開先リポジトリの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選びます。`public` への push で mdBook をビルドし、生成した `book/` をデプロイします。先に push 済みなら **Actions → Publish learning guide → Run workflow** で `public` を選んで実行できます。公開 URL は成功した deploy ジョブの Environment に表示されます。[ワークフロー](.github/workflows/pages.yml) · [GitHub Pages の公開元設定](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)

@@ -8,6 +8,7 @@ src = "src"
 create-missing = false
 
 [output.html]
+git-repository-url = "https://github.com/hjosugi/awesome-elixir-erlang-ja"
 default-theme = "light"
 preferred-dark-theme = "navy"
 additional-css = ["theme/guide.css"]

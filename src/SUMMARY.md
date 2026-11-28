@@ -5,6 +5,7 @@
 # 手を動かす
 
 - [最初の30分](start.md)
+- [起動できる7つのサンプル](samples.md)
 - [16週間のロードマップ](roadmap.md)
 - [実験室 · プロセスと監督](lab.md)
 - [本番運用と BEAM 内部](runtime.md)

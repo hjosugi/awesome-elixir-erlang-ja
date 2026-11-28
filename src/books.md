@@ -36,6 +36,8 @@
 
 **観測した仕組みを VM 側から読む。** Erik Stenman『The BEAM Book』は初版を無料でオンライン公開している。まず scheduling と garbage collection を開き、プロセスを待機させた時間と、実際にスケジュールされて処理した時間を区別する。**第2版は2026年10月1日刊行、OTP 29 対応**。BeamAsm JIT の新章、term storage や ETS の説明を加筆している。ETS の所有プロセスが終了する場合を試すときは、`heir` オプションも含めて公式 API と照らし合わせる。[初版の本文](https://blog.stenmans.org/theBeamBook/)・[著者による第2版の案内](https://happihacking.com/resources/the-beam-book/)・[ETS リファレンス](https://www.erlang.org/doc/apps/stdlib/ets.html)
 
+日本から読む場合、初版は著者サイトでそのまま読める。第2版の PDF・EPUB 直販は EU VAT 圏の購入者向けで、著者は Kindle 版の案内も掲載している。刊行日と改訂内容は著者の目録で確認できる。[著者の目録](https://happihacking.com/resources/)・[直販条件と他の版](https://happihacking.com/resources/the-beam-book/)
+
 ## 型システムを研究まで追う
 
 1. **設計の出発点**。Castagna・Duboc・Valim の *The Design Principles of the Elixir Type System* は、型を値の集合として扱い、合併・交差・否定でプログラムを記述する設計を説明する。最初は `case` の各節に到達できる値を手で書き出し、論文の例と見比べる。[掲載誌の論文](https://doi.org/10.22152/programming-journal.org/2024/8/4)

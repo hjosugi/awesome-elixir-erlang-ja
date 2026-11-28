@@ -1,13 +1,13 @@
 # バージョンと型システム
 
-新しく始めるなら、**Elixir 1.20.5 と Erlang/OTP 29.1.3** を組み合わせる。Elixir の互換表では 1.20 系が OTP 27・28・29 に対応している。既存プロジェクトを読むときは、先にプロジェクトの指定と `mix.lock` を確かめる。調査日は **2026年11月27日（日本時間）**。以下の公開日は配布元に記載された日付に従う。[Elixir の互換表](https://hexdocs.pm/elixir/compatibility-and-deprecations.html)・[Erlang/OTP のダウンロード](https://www.erlang.org/downloads)
+新しく始めるなら、**Elixir 1.20.5 と Erlang/OTP 29.1.3** を組み合わせる。Elixir の互換表では 1.20 系が OTP 27・28・29 に対応している。既存プロジェクトを読むときは、先にプロジェクトの指定と `mix.lock` を確かめる。調査日は **2026年11月28日（日本時間）**。以下の公開日は配布元に記載された日付に従う。[Elixir の互換表](https://hexdocs.pm/elixir/compatibility-and-deprecations.html)・[Erlang/OTP のダウンロード](https://www.erlang.org/downloads)
 
 ## 言語と実行環境
 
 | 対象 | 確認した版と公開日 | 読み方と根拠 |
 | --- | --- | --- |
 | Elixir | **1.20.5**（2026-10-29 UTC） | 1.20.0 は6月3日公開。型警告の例は 1.20.0 の発表にまとまっている。[1.20.5 リリース](https://github.com/elixir-lang/elixir/releases/tag/v1.20.5)・[1.20.0 発表](https://elixir-lang.org/blog/2026/06/03/elixir-v1-20-0-released/) |
-| Elixir 1.21 の開発版 | **v1.21-latest**（2026-11-27 UTC に自動リリース作成） | 調査時点の `v1.21` で始まる公開タグはこの自動ビルドだけだった。番号付きの正式版と RC のタグは未確認。開発ブランチを追う人はこの区別に注意したい。[自動ビルド](https://github.com/elixir-lang/elixir/releases/tag/v1.21-latest)・[1.21 の公開タグ](https://api.github.com/repos/elixir-lang/elixir/git/matching-refs/tags/v1.21) |
+| Elixir 1.21 の開発版 | **v1.21-latest**（2026-11-27 UTC に自動リリース作成） | 調査時点の `v1.21` で始まる公開タグはこの自動ビルドだけだった。同じコミットの `VERSION` は `1.21.0-dev`。番号付きの正式版・RC のタグは掲載されていない。[確認した VERSION](https://github.com/elixir-lang/elixir/blob/096bc20d7cc4999b767acc042d1ea036240c773c/VERSION)・[自動ビルド](https://github.com/elixir-lang/elixir/releases/tag/v1.21-latest)・[1.21 の公開タグ](https://api.github.com/repos/elixir-lang/elixir/git/matching-refs/tags/v1.21) |
 | Erlang/OTP | **29.1.3**（2026-11-24） | OTP は複数のメジャー系列に同日パッチが出ることがある。現行系列は公式 Downloads と個別パッチの両方で確認する。[Downloads](https://www.erlang.org/downloads)・[29.1.3 の変更点](https://www.erlang.org/patches/OTP-29.1.3) |
 
 OTP 29 のリリースノートでは、従来のタプルを使う record と、ランタイムが型として扱う native record を見比べたい。後者は OTP 29 では実験的機能。ガード `is_integer/3` が整数の範囲を判定する例、内包表記に関する EEP 77・78、新しいコンパイラ警告にも短い実例がある。[OTP 29 Highlights](https://www.erlang.org/blog/highlights-otp-29/)
@@ -35,17 +35,19 @@ Web・ジョブ・データ処理から、今作りたいものに合う行を�
 | Oban | 2.24.2 | 2026-10-14 | 保存したジョブを一度失敗させ、再試行時にも副作用が重複しない処理を書く。[Oban.Worker](https://hexdocs.pm/oban/Oban.Worker.html)・[公開履歴](https://hex.pm/packages/oban/versions) |
 | GenStage | 1.3.2 | 2025-07-15 | consumer の要求件数（demand）を変え、producer が生成するタイミングを記録する。[GenStage](https://hexdocs.pm/gen_stage/GenStage.html)・[公開履歴](https://hex.pm/packages/gen_stage/versions) |
 | Broadway | 1.3.1 | 2026-11-04 | 受信、処理、確認応答の境界を追い、成功したメッセージと失敗したメッセージがどこへ渡るか調べる。[Broadway](https://hexdocs.pm/broadway/Broadway.html)・[Hex 配布版](https://hex.pm/packages/broadway/1.3.1) |
-| Nx | 1.0.0 | 2026-09-10 | 2次元テンソルを作り、軸を変えて和を取る。式を書き換える前に形状と型を予測する。[Nx](https://hexdocs.pm/nx/Nx.html)・[公開履歴](https://hex.pm/packages/nx/versions) |
+| Nx | 1.1.0 | 2026-11-27 UTC（日本時間28日） | 2次元テンソルを作り、軸を変えて和を取る。式を書き換える前に形状と型を予測する。[Nx](https://hexdocs.pm/nx/Nx.html)・[1.1.0 の配布記録](https://hex.pm/packages/nx/1.1.0)・[公式変更点](https://github.com/elixir-nx/nx/releases/tag/v1.1.0) |
 | Livebook | 0.19.11 | 2026-11-25 | 空のノートを作り、前のセルで定義した値を使うセルを追加。再評価後の結果と説明を一緒に保存する。[Livebook](https://livebook.dev/)・[リリース](https://github.com/livebook-dev/livebook/releases/tag/v0.19.11) |
 | Expert | 0.2.4 | 2026-11-17 UTC | Elixir 用の言語サーバー。自分のエディタで設定し、定義への移動とコンパイル診断の両方を試す。[Expert](https://expert-lsp.org/)・[リリース](https://github.com/expert-lsp/expert/releases/tag/v0.2.4) |
 | Gleam | 1.19.2 | 2026-10-12 UTC | BEAM を共有する静的型付き言語。`Result` の成功・失敗をパターンマッチし、分岐を一つ消したときのコンパイラの反応を Elixir と比較する。[言語ツアー](https://tour.gleam.run/)・[リリース](https://github.com/gleam-lang/gleam/releases/tag/v1.19.2) |
 
 ## ソース読解用ライブラリの版
 
+NimblePool は11月16日に Hex へ 1.2.0 が配布された。GitHub のタグ表示と配布版が異なるため、以下は Hex の配布記録、読解章はテストを確認したコミットを参照する。[配布メタデータ](https://hex.pm/api/packages/nimble_pool/releases/1.2.0)・[GitHub タグ](https://github.com/dashbitco/nimble_pool/tags)
+
 読解会で同じコードを開くときに使える版を挙げる。実際に追うファイルと問いは[ソース読解ガイド](reading.md)にまとめた。
 
 | 組織 | 確認した公開版 |
 | --- | --- |
-| Dashbit | [NimbleOptions 1.2.0](https://github.com/dashbitco/nimble_options/tree/v1.2.0)、[NimblePool 1.1.0](https://hex.pm/packages/nimble_pool/1.1.0)、[Mox 1.3.2](https://hex.pm/packages/mox/1.3.2)、[Flow 1.2.4](https://hex.pm/packages/flow/1.2.4)。Mint.OTLP は公開タグを確認できなかったため[調査したコミット](https://github.com/dashbitco/mint_otlp/tree/1e96fb33500573a4d0805f8fd7bc854830c6dad2)を参照。 |
+| Dashbit | [NimbleOptions 1.2.0](https://github.com/dashbitco/nimble_options/tree/v1.2.0)、[NimblePool 1.2.0](https://hex.pm/packages/nimble_pool/1.2.0)、[Mox 1.3.2](https://hex.pm/packages/mox/1.3.2)、[Flow 1.2.4](https://hex.pm/packages/flow/1.2.4)。Mint.OTLP は公開タグを確認できなかったため[調査したコミット](https://github.com/dashbitco/mint_otlp/tree/1e96fb33500573a4d0805f8fd7bc854830c6dad2)を参照。 |
 | Livebook | [Kino 0.19.1](https://hex.pm/packages/kino/0.19.1)、[Pythonx 0.4.11](https://hex.pm/packages/pythonx/0.4.11)、[ElixirKit 0.1.0](https://hex.pm/packages/elixirkit/0.1.0) |
 | Tidewave | Phoenix 向けのリポジトリ名は `tidewave_phoenix`、Hex 上の名前は [tidewave 0.9.2](https://hex.pm/packages/tidewave/0.9.2)。 |

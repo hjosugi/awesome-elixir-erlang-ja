@@ -1,7 +1,8 @@
 # Elixir / Erlang 実践ガイド
 
-日本語の学習ロードマップ、ソースコード読解、Awesome リストを収めた mdBook。2026年11月27日時点の資料をもとに、同じ BEAM の上で Elixir と Erlang を行き来しながら学べます。
+日本語の学習ロードマップ、ソースコード読解、Awesome リストを収めた mdBook。2026年11月28日時点の資料をもとに、同じ BEAM の上で Elixir と Erlang を行き来しながら学べます。
 
+- [実行サンプル7本](src/samples.md)を ZIP で取得し、Nix と Go Task で起動する。
 - [最初の30分](src/start.md)で UTF-8 のバイナリとプロセス間通信を試す。
 - [16週間のロードマップ](src/roadmap.md)から、自分の到達課題を選ぶ。
 - [監督ツリーの実験](src/lab.md)で Elixir の Supervisor と Erlang の gen_server を一緒に動かす。

@@ -2,15 +2,15 @@
 
 どれも独立したプロジェクトです。初めてなら Elixir のカウンターを実行し、次に Erlang のゲートで監督と状態遷移を比べてください。ブラウザで手応えを見たい人は Phoenix から始められます。
 
-| ZIP ファイル | 試せること | 起動後の目印 |
-| --- | --- | --- |
-| [elixir-otp-sample](downloads/elixir-otp-sample.zip) | 並行タスクから一つの GenServer に加算し、子を再起動する | 合計 `15` が `0` に戻る |
-| [erlang-otp-sample](downloads/erlang-otp-sample.zip) | Rebar3 で監督付きの `gen_statem` を起動する | 解錠後は1人だけ入場できる |
-| [phoenix-liveview-sample](downloads/phoenix-liveview-sample.zip) | WebSocket 越しに投票し、接続ごとの状態を見る | 4000番の画面で票が増え、再読み込みで0票になる |
-| [oban-sqlite-sample](downloads/oban-sqlite-sample.zip) | 同じイベントを2回キューに入れ、Ecto で SQLite に記録する | `completed_jobs=2 saved_receipts=1` |
-| [broadway-sample](downloads/broadway-sample.zip) | producer に届く demand と、変換成功・失敗の確認応答を追う | 整数3件は成功、文字列 `broken` は失敗 |
-| [ash-sample](downloads/ash-sample.zip) | 本を登録して読了にするアクションを ETS 上で試す | 同じ本の `finished` が `false` から `true` になる |
-| [livebook-nx-sample](downloads/livebook-nx-sample.zip) | ノート上で2地点×3日間の気温から平均を出す | 地点ごとの平均は `[20.0, 16.0]` |
+| サンプル | 配布 | 試せること | 起動後の目印 |
+| --- | --- | --- | --- |
+| [elixir-otp-sample](https://github.com/hjosugi/elixir-otp-sample) | [ZIP](downloads/elixir-otp-sample.zip) | 並行タスクから一つの GenServer に加算し、子を再起動する | 合計 `15` が `0` に戻る |
+| [erlang-otp-sample](https://github.com/hjosugi/erlang-otp-sample) | [ZIP](downloads/erlang-otp-sample.zip) | Rebar3 で監督付きの `gen_statem` を起動する | 解錠後は1人だけ入場できる |
+| [phoenix-liveview-sample](https://github.com/hjosugi/phoenix-liveview-sample) | [ZIP](downloads/phoenix-liveview-sample.zip) | WebSocket 越しに投票し、接続ごとの状態を見る | 4000番の画面で票が増え、再読み込みで0票になる |
+| [oban-sqlite-sample](https://github.com/hjosugi/oban-sqlite-sample) | [ZIP](downloads/oban-sqlite-sample.zip) | 同じイベントを2回キューに入れ、Ecto で SQLite に記録する | `completed_jobs=2 saved_receipts=1` |
+| [broadway-sample](https://github.com/hjosugi/broadway-sample) | [ZIP](downloads/broadway-sample.zip) | producer に届く demand と、変換成功・失敗の確認応答を追う | 整数3件は成功、文字列 `broken` は失敗 |
+| [ash-sample](https://github.com/hjosugi/ash-sample) | [ZIP](downloads/ash-sample.zip) | 本を登録して読了にするアクションを ETS 上で試す | 同じ本の `finished` が `false` から `true` になる |
+| [livebook-nx-sample](https://github.com/hjosugi/livebook-nx-sample) | [ZIP](downloads/livebook-nx-sample.zip) | ノート上で2地点×3日間の気温から平均を出す | 地点ごとの平均は `[20.0, 16.0]` |
 
 ## 起動と終了
 
